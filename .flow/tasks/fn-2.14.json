@@ -1,0 +1,17 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-01-12T23:42:27.731703Z",
+  "depends_on": [
+    "fn-2.12",
+    "fn-2.13"
+  ],
+  "epic": "fn-2",
+  "id": "fn-2.14",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-2.14.md",
+  "status": "todo",
+  "title": "Defects: Defect logging with severity and photo evidence",
+  "updated_at": "2026-01-12T23:43:49.469265Z"
+}

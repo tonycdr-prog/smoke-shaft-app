@@ -1,0 +1,16 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-01-12T23:42:46.664046Z",
+  "depends_on": [
+    "fn-2.17"
+  ],
+  "epic": "fn-2",
+  "id": "fn-2.18",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-2.18.md",
+  "status": "todo",
+  "title": "Reports: PDF sharing via email and share sheet",
+  "updated_at": "2026-01-12T23:43:51.738495Z"
+}

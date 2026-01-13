@@ -1,0 +1,16 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-01-12T23:43:00.680226Z",
+  "depends_on": [
+    "fn-2.5"
+  ],
+  "epic": "fn-2",
+  "id": "fn-2.22",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-2.22.md",
+  "status": "todo",
+  "title": "UI: Offline status indicator and sync progress",
+  "updated_at": "2026-01-12T23:43:53.734075Z"
+}

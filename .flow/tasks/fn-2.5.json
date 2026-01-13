@@ -1,0 +1,17 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-01-12T23:41:48.483418Z",
+  "depends_on": [
+    "fn-2.2",
+    "fn-2.3"
+  ],
+  "epic": "fn-2",
+  "id": "fn-2.5",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-2.5.md",
+  "status": "todo",
+  "title": "Sync: Configure PowerSync for offline-first data synchronization",
+  "updated_at": "2026-01-12T23:43:26.605462Z"
+}

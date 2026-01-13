@@ -1,0 +1,23 @@
+{
+  "assignee": "tonycdr@hotmail.co.uk",
+  "claim_note": "",
+  "claimed_at": "2026-01-12T23:56:04.916780Z",
+  "created_at": "2026-01-12T23:41:31.618039Z",
+  "depends_on": [],
+  "epic": "fn-2",
+  "evidence": {
+    "commits": [
+      "c8c994f8bc04887a8c47c38ec09ece0d726c1e1c"
+    ],
+    "prs": [],
+    "tests": [
+      "project structure created"
+    ]
+  },
+  "id": "fn-2.1",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-2.1.md",
+  "status": "done",
+  "title": "Project setup: Create Flutter project with core dependencies",
+  "updated_at": "2026-01-13T00:03:25.802065Z"
+}
