@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "tonycdr@hotmail.co.uk",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-13T00:10:59.764943Z",
   "created_at": "2026-01-12T23:41:32.869980Z",
   "depends_on": [
     "fn-2.1"
   ],
   "epic": "fn-2",
+  "evidence": {
+    "commits": [
+      "e0f8575bfcaa4cc1c0fa2214bed1abb44b635c8d"
+    ],
+    "prs": [],
+    "tests": [
+      "SQL migrations created"
+    ]
+  },
   "id": "fn-2.2",
   "priority": null,
   "spec_path": ".flow/tasks/fn-2.2.md",
-  "status": "todo",
+  "status": "done",
   "title": "Backend setup: Configure Supabase project with database schema",
-  "updated_at": "2026-01-12T23:43:24.340231Z"
+  "updated_at": "2026-01-13T00:20:45.314802Z"
 }
